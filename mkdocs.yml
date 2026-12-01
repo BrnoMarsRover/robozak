@@ -1,0 +1,32 @@
+site_name: Robožák
+site_description: Dokumentace k projektu Robožák
+
+repo_name: BrnoMarsRover/robozak
+repo_url: https://github.com/BrnoMarsRover/robozak
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+
+nav:
+  - Home: index.md
+  - Updates: updates.md
+  - Big Picture: big_picture.md
+  - Konstrukce:
+      - Komponenty: construction/komponenty.md
+      - Návody: construction/navody.md
+  - Hardware:
+      - Architektura a zapojení: hardware/zapojeni.md
+      - Napájení systému: hardware/napajeni.md
+      - Pinout: hardware/pinout.md
+      - Main board: hardware/main_board/main_board.md
+  - Software:
+      - Přehled: software/software.md
+  # Tuto sekci smažte, až ji nebudete potřebovat
+  - Jak psát dokumentaci: jak_psat_dokumentaci.md

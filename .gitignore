@@ -1,0 +1,24 @@
+# KiCad
+**/*-backups/
+**/fp-info-cache
+**/_autosave-*
+**/*.kicad_prl
+**/*.bak
+**/*.lck
+
+# Build
+**/build/
+**/cmake-build-debug/
+**/pico-sdk/
+
+# MkDocs
+site/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
