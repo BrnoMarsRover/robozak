@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Komponenty - Robožák</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Komponenty";
+        var mkdocs_page_input_path = "construction/komponenty.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> Robožák
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../updates/">Updates</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../big_picture/">Big Picture</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Konstrukce</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Komponenty</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#tabulka-komponent">Tabulka komponent</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../navody/">Návody</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Hardware</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../hardware/zapojeni/">Architektura a zapojení</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../hardware/napajeni/">Napájení systému</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../hardware/pinout/">Pinout</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../hardware/main_board/main_board/">Main board</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Software</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../software/software/">Přehled</a>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../jak_psat_dokumentaci/">Jak psát dokumentaci</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">Robožák</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Konstrukce</li>
+      <li class="breadcrumb-item active">Komponenty</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/BrnoMarsRover/robozak/edit/main/docs/construction/komponenty.md">Edit on BrnoMarsRover/robozak</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="komponenty">Komponenty<a class="headerlink" href="#komponenty" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">VZOR – smaž tento blok i ukázkové řádky tabulky</p>
+<p>Seznam všech komponent pro <strong>jeden kus</strong> výrobku. Název v tabulce je odkaz do obchodu.
+Na konec tabulky přidej odkazy na BOM jednotlivých DPS. Pokud se nakupuje ve více vlnách,
+udělej pro každý nákup samostatnou stránku (např. <code>construction/nakup_1.md</code>) a přidej ji do <code>mkdocs.yml</code>.</p>
+</div>
+<p>Všechny komponenty potřebné pro realizaci jednoho kusu. Komponenty vybíráme primárně z obchodů
+[DOPLNIT: např. Mouser, LaskaKit, TME].</p>
+<h2 id="tabulka-komponent">Tabulka komponent<a class="headerlink" href="#tabulka-komponent" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Název</th>
+<th>Obchod</th>
+<th>Množství</th>
+<th>Cena (ks)</th>
+<th>Cena celkem</th>
+<th>Poznámka</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://rpishop.cz/raspberry-pi-4/1598-raspberry-pi-4-model-b-4gb-ram.html">Raspberry Pi 4 Model B, 4 GB RAM</a></td>
+<td>RPishop</td>
+<td>1</td>
+<td>[DOPLNIT] Kč</td>
+<td>[DOPLNIT] Kč</td>
+<td>řídicí počítač</td>
+</tr>
+<tr>
+<td><a href="https://www.laskakit.cz/en/inmp441-modul-i2s-mikrofonu/">INMP441 modul I2S mikrofonu</a></td>
+<td>LaskaKit</td>
+<td>1</td>
+<td>98 Kč</td>
+<td>98 Kč</td>
+<td>LA131146, napájení jen 3,3 V</td>
+</tr>
+<tr>
+<td><a href="https://www.laskakit.cz/en/max98357-i2s-mono-zesilovac-3w/">MAX98357 I2S mono zesilovač 3W</a></td>
+<td>LaskaKit</td>
+<td>1</td>
+<td>98 Kč</td>
+<td>98 Kč</td>
+<td>LA230011, 3 W do 4 Ω, napájení 5 V</td>
+</tr>
+<tr>
+<td><a href="https://www.tme.eu/cz/katalog/?queryPhrase=VS-FR10F-4">Visaton FR 10 F, 4 Ω, 10 cm</a></td>
+<td>TME</td>
+<td>1</td>
+<td>205 Kč</td>
+<td>205 Kč</td>
+<td>VS-FR10F-4, 86 dB (1 W/1 m), 20 W</td>
+</tr>
+<tr>
+<td><a href="../hardware/main_board/ibom.html">BOM Main PCB</a></td>
+<td>[DOPLNIT]</td>
+<td>1</td>
+<td>-</td>
+<td>0 Kč</td>
+<td>BOM generované v KiCadu</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Celkem: [DOPLNIT] Kč</strong> (bez Raspberry Pi 196 Kč)</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../../big_picture/" class="btn btn-neutral float-left" title="Big Picture"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../navody/" class="btn btn-neutral float-right" title="Návody">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/BrnoMarsRover/robozak" class="fa fa-code-fork" style="color: #fcfcfc"> BrnoMarsRover/robozak</a>
+        </span>
+    
+    
+      <span><a href="../../big_picture/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../navody/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

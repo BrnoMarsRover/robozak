@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Jak psát dokumentaci - Robožák</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Jak ps\u00e1t dokumentaci";
+        var mkdocs_page_input_path = "jak_psat_dokumentaci.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Robožák
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../updates/">Updates</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../big_picture/">Big Picture</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Konstrukce</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../construction/komponenty/">Komponenty</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../construction/navody/">Návody</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Hardware</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hardware/zapojeni/">Architektura a zapojení</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hardware/napajeni/">Napájení systému</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hardware/pinout/">Pinout</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hardware/main_board/main_board/">Main board</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Software</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../software/software/">Přehled</a>
+                  </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Jak psát dokumentaci</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#jak-poznat-vzor">Jak poznat vzor</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#kam-co-patri">Kam co patří</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pridani-nove-stranky">Přidání nové stránky</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#markdown-tahak">Markdown tahák</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cesty-k-obrazkum">Cesty k obrázkům</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Robožák</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Jak psát dokumentaci</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/BrnoMarsRover/robozak/edit/main/docs/jak_psat_dokumentaci.md">Edit on BrnoMarsRover/robozak</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="jak-psat-dokumentaci">Jak psát dokumentaci<a class="headerlink" href="#jak-psat-dokumentaci" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">VZOR / NÁVOD</p>
+<p>Tato stránka je jen návod pro autory. Až ji nebudete potřebovat, smažte soubor
+<code>docs/jak_psat_dokumentaci.md</code> a řádek „Jak psát dokumentaci“ v <code>mkdocs.yml</code>.</p>
+</div>
+<h2 id="jak-poznat-vzor">Jak poznat vzor<a class="headerlink" href="#jak-poznat-vzor" title="Permanent link">&para;</a></h2>
+<p>Každá stránka obsahuje na začátku žlutý blok <strong>VZOR</strong>. Text pod ním ukazuje,
+co a jak na stránku psát. Všechno, co je potřeba nahradit, je označené jako
+<code>[DOPLNIT: …]</code>.</p>
+<p>Při psaní stránky:</p>
+<ol>
+<li>Smaž blok <code>!!! warning "VZOR …"</code> (i s odsazeným textem pod ním).</li>
+<li>Nahraď všechna <code>[DOPLNIT: …]</code> skutečným obsahem.</li>
+<li>Ukázkové řádky, které nepotřebuješ, smaž.</li>
+</ol>
+<p>Rychlá kontrola, jestli někde nezůstal vzor:</p>
+<pre><code class="language-bash">grep -rn -e &quot;VZOR&quot; -e &quot;DOPLNIT&quot; docs/
+</code></pre>
+<h2 id="kam-co-patri">Kam co patří<a class="headerlink" href="#kam-co-patri" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Obsah</th>
+<th>Soubor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Úvod, autoři, odkaz na repo</td>
+<td><code>docs/index.md</code></td>
+</tr>
+<tr>
+<td>Novinky, úkoly, termíny (nejnovější nahoře)</td>
+<td><code>docs/updates.md</code></td>
+</tr>
+<tr>
+<td>Zadání a navržené řešení</td>
+<td><code>docs/big_picture.md</code></td>
+</tr>
+<tr>
+<td>Seznam a nákup komponent</td>
+<td><code>docs/construction/komponenty.md</code></td>
+</tr>
+<tr>
+<td>Návody na sestavení</td>
+<td><code>docs/construction/navody.md</code></td>
+</tr>
+<tr>
+<td>Blokové schéma, konektory</td>
+<td><code>docs/hardware/zapojeni.md</code></td>
+</tr>
+<tr>
+<td>Napájení a spotřeba</td>
+<td><code>docs/hardware/napajeni.md</code></td>
+</tr>
+<tr>
+<td>Pinout mikrokontroléru</td>
+<td><code>docs/hardware/pinout.md</code></td>
+</tr>
+<tr>
+<td>Jednotlivé desky (BOM, schéma, chyby)</td>
+<td><code>docs/hardware/&lt;deska&gt;/&lt;deska&gt;.md</code></td>
+</tr>
+<tr>
+<td>Software, flashování, knihovny</td>
+<td><code>docs/software/software.md</code></td>
+</tr>
+<tr>
+<td>Obrázky</td>
+<td><code>docs/images/</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pridani-nove-stranky">Přidání nové stránky<a class="headerlink" href="#pridani-nove-stranky" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Vytvoř soubor <code>.md</code> ve správné složce v <code>docs/</code>.</li>
+<li>Přidej ho do <code>nav:</code> v <code>mkdocs.yml</code>, jinak se nezobrazí v menu:</li>
+</ol>
+<pre><code class="language-yaml">  - Hardware:
+      - Nová deska: hardware/nova_deska/nova_deska.md
+</code></pre>
+<h2 id="markdown-tahak">Markdown tahák<a class="headerlink" href="#markdown-tahak" title="Permanent link">&para;</a></h2>
+<pre><code class="language-markdown">## Nadpis sekce
+### Podnadpis
+
+**tučně**, *kurzíva*, `kód`
+
+- odrážka
+1. číslovaný seznam
+
+[Text odkazu](https://example.com)
+[Odkaz na jinou stránku](../hardware/pinout.md)
+![Popis obrázku](../images/nazev.png)
+
+| Sloupec A | Sloupec B |
+|-----------|-----------|
+| hodnota   | hodnota   |
+</code></pre>
+<p>Upozornění (admonition):</p>
+<pre><code class="language-markdown">!!! note &quot;Poznámka&quot;
+    Odsazený text o 4 mezery.
+
+!!! danger &quot;Pozor&quot;
+    Důležité varování.
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Poznámka</p>
+<p>Takhle vypadá poznámka.</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Pozor</p>
+<p>Takhle vypadá varování.</p>
+</div>
+<h2 id="cesty-k-obrazkum">Cesty k obrázkům<a class="headerlink" href="#cesty-k-obrazkum" title="Permanent link">&para;</a></h2>
+<p>Cesta je vždy relativní k souboru, ze kterého odkazuješ:</p>
+<ul>
+<li>z <code>docs/index.md</code> → <code>images/obrazek.png</code></li>
+<li>z <code>docs/hardware/zapojeni.md</code> → <code>../images/obrazek.png</code></li>
+<li>z <code>docs/hardware/main_board/main_board.md</code> → <code>../../images/obrazek.png</code></li>
+</ul>
+<p>Diagramy z draw.io ukládej jako <code>.drawio.svg</code>. Dají se zobrazit jako obrázek
+a zároveň znovu otevřít a upravit v draw.io.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../software/software/" class="btn btn-neutral float-left" title="Přehled"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/BrnoMarsRover/robozak" class="fa fa-code-fork" style="color: #fcfcfc"> BrnoMarsRover/robozak</a>
+        </span>
+    
+    
+      <span><a href="../software/software/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
