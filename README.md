@@ -13,6 +13,7 @@ Dokumentace se píše v [MkDocs](https://www.mkdocs.org/) ve složce `docs/` a p
 | `software/` | Firmware a další software. |
 | `cad/` | 3D modely (STEP, STL, odkazy na Fusion). |
 
+<!-- toto není nutné
 ## Lokální náhled dokumentace
 
 ```bash
@@ -26,3 +27,5 @@ Pak otevři <http://127.0.0.1:8000>.
 
 1. Pushni do `main`, workflow vytvoří větev `gh-pages`.
 2. **Settings → Pages → Source: Deploy from a branch → `gh-pages` / `root`**.
+
+-->
