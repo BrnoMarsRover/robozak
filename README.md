@@ -2,6 +2,8 @@
 
 Repozitář projektu Robožák – software, plošné spoje, 3D modely a dokumentace.
 
+Odkaz na stránky: https://brnomarsrover.github.io/robozak/
+
 Dokumentace se píše v [MkDocs](https://www.mkdocs.org/) ve složce `docs/` a po každém pushi do `main` se automaticky publikuje na GitHub Pages.
 
 ## Struktura repozitáře
